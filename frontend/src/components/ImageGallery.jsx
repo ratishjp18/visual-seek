@@ -36,7 +36,7 @@ export default function ImageGallery({
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             placeholder="Filter gallery by filename..."
-            className="w-full pl-10 pr-4 py-2 bg-slate-950 border border-slate-800 rounded-xl text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-500"
+            className="w-full pl-10 pr-4 py-2 bg-slate-950 border border-slate-800 rounded-xl text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-brand-500"
           />
         </div>
 
@@ -136,7 +136,7 @@ export default function ImageGallery({
                       e.stopPropagation();
                       onInspectImage(image);
                     }}
-                    className="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-white text-xs transition-all"
+                    className="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-100 text-xs transition-all"
                     title="View details"
                   >
                     <Eye className="w-4 h-4" />

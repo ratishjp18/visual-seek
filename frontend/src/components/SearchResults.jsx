@@ -42,7 +42,7 @@ export default function SearchResults({
                 {search_time_ms} ms
               </span>
             </div>
-            <h3 className="text-base font-semibold text-white mt-1">
+            <h3 className="text-base font-semibold text-slate-100 mt-1">
               {query_type === 'text' ? (
                 <span>&ldquo;{query_text}&rdquo;</span>
               ) : (
@@ -53,7 +53,7 @@ export default function SearchResults({
         </div>
 
         <div className="text-right">
-          <div className="text-2xl font-bold font-mono text-white tracking-tight">
+          <div className="text-2xl font-bold font-mono text-slate-100 tracking-tight">
             {total_found}
           </div>
           <div className="text-xs text-slate-400">Relevant results retrieved</div>
@@ -91,7 +91,7 @@ export default function SearchResults({
                 {/* Similarity Score Pill */}
                 <div className="absolute top-3 left-3 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-950/85 backdrop-blur-md border border-slate-700/80 text-xs font-mono font-bold shadow-lg">
                   <div className={`w-2 h-2 rounded-full bg-gradient-to-r ${getScoreColor(similarity_percentage)}`} />
-                  <span className="text-white">{similarity_percentage}% match</span>
+                  <span className="text-slate-100">{similarity_percentage}% match</span>
                 </div>
 
                 {/* Rank Badge */}
@@ -106,7 +106,7 @@ export default function SearchResults({
                       e.stopPropagation();
                       onInspectImage(image);
                     }}
-                    className="p-2.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 text-white text-xs font-medium flex items-center gap-1.5 transition-all shadow-md"
+                    className="p-2.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 text-slate-100 text-xs font-medium flex items-center gap-1.5 transition-all shadow-md"
                     title="View details & zoom"
                   >
                     <Eye className="w-4 h-4" />

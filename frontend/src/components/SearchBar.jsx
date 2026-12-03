@@ -109,7 +109,7 @@ export default function SearchBar({ onSearchText, onSearchImage, isSearching }) 
               value={textQuery}
               onChange={(e) => setTextQuery(e.target.value)}
               placeholder='Describe any image (e.g. "Red sports car parked near a mountain")...'
-              className="w-full pl-12 pr-28 py-4 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-slate-700 focus:border-brand-500 focus:bg-slate-900 text-white placeholder-slate-500 shadow-2xl transition-all outline-none text-base"
+              className="w-full pl-12 pr-28 py-4 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-slate-700 focus:border-brand-500 focus:bg-slate-900 text-slate-100 placeholder-slate-500 shadow-2xl transition-all outline-none text-base"
             />
             {textQuery && (
               <button
@@ -123,7 +123,7 @@ export default function SearchBar({ onSearchText, onSearchImage, isSearching }) 
             <button
               type="submit"
               disabled={!textQuery.trim() || isSearching}
-              className="absolute right-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-brand-600 to-brand-500 hover:from-brand-500 hover:to-brand-400 disabled:opacity-40 text-white font-medium text-sm transition-all flex items-center gap-1.5 shadow-md shadow-brand-500/25"
+              className="absolute right-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-fuchsia-500 via-purple-500 to-indigo-500 hover:from-fuchsia-400 hover:to-indigo-400 disabled:opacity-40 text-white font-medium text-sm transition-all flex items-center gap-1.5 shadow-md shadow-brand-500/25"
             >
               {isSearching ? (
                 <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />
@@ -137,7 +137,7 @@ export default function SearchBar({ onSearchText, onSearchImage, isSearching }) 
           </div>
 
           {/* Quick prompt pills */}
-          <div className="pt-3">
+          <div className="pt-10">
             <div className="flex items-center gap-1.5 text-xs text-slate-400 mb-2">
               <Sparkles className="w-3.5 h-3.5 text-brand-400" />
               <span>Try natural-language examples:</span>
@@ -201,7 +201,7 @@ export default function SearchBar({ onSearchText, onSearchImage, isSearching }) 
                 </div>
                 <div>
                   <div className="flex items-center gap-2">
-                    <span className="text-sm font-semibold text-white">Reference Image Selected</span>
+                    <span className="text-sm font-semibold text-slate-100">Reference Image Selected</span>
                     <span className="text-[10px] px-2 py-0.5 rounded bg-brand-500/20 text-brand-300 font-mono">
                       Query Vector
                     </span>
@@ -223,7 +223,7 @@ export default function SearchBar({ onSearchText, onSearchImage, isSearching }) 
                 <button
                   type="submit"
                   disabled={isSearching}
-                  className="px-5 py-2 rounded-xl bg-gradient-to-r from-brand-600 to-brand-500 hover:from-brand-500 text-white font-medium text-xs shadow-lg shadow-brand-500/25 flex items-center gap-2"
+                  className="px-5 py-2 rounded-xl bg-gradient-to-r from-fuchsia-500 via-purple-500 to-indigo-500 hover:from-fuchsia-400 text-white font-medium text-xs shadow-lg shadow-brand-500/25 flex items-center gap-2"
                 >
                   {isSearching ? (
                     <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />

@@ -64,7 +64,7 @@ export default function ImageDetailModal({
             href={image.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="absolute top-4 left-4 p-2 rounded-lg bg-slate-900/80 hover:bg-slate-800 text-slate-300 hover:text-white text-xs flex items-center gap-1.5 transition-all"
+            className="absolute top-4 left-4 p-2 rounded-lg bg-slate-900/80 hover:bg-slate-800 text-slate-300 hover:text-slate-100 text-xs flex items-center gap-1.5 transition-all"
             title="Open original high-res image"
           >
             <Maximize2 className="w-4 h-4" />
@@ -79,7 +79,7 @@ export default function ImageDetailModal({
             {/* Header / Filename */}
             <div className="flex items-start justify-between gap-3">
               <div>
-                <h3 className="text-base font-bold text-white break-all leading-tight">
+                <h3 className="text-base font-bold text-slate-100 break-all leading-tight">
                   {image.original_name}
                 </h3>
                 <span className="text-xs text-slate-500 font-mono mt-1 block">
@@ -88,7 +88,7 @@ export default function ImageDetailModal({
               </div>
               <button
                 onClick={onClose}
-                className="p-1.5 text-slate-400 hover:text-white rounded-lg hover:bg-slate-800"
+                className="p-1.5 text-slate-400 hover:text-slate-100 rounded-lg hover:bg-slate-800"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -189,7 +189,7 @@ export default function ImageDetailModal({
                   value={newTagInput}
                   onChange={(e) => setNewTagInput(e.target.value)}
                   placeholder="Add custom tag..."
-                  className="flex-1 px-3 py-1.5 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-brand-500"
+                  className="flex-1 px-3 py-1.5 bg-slate-950 border border-slate-800 rounded-xl text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-brand-500"
                 />
                 <button
                   type="submit"

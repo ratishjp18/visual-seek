@@ -18,18 +18,16 @@ export default function Navbar({ activeTab, setActiveTab, onOpenUpload, stats })
           {/* Logo & Brand */}
           <div className="flex items-center gap-3">
             <div className="relative group cursor-pointer" onClick={() => setActiveTab('search')}>
-              <div className="w-10 h-10 rounded-xl overflow-hidden p-[1px] bg-gradient-to-tr from-cyan-400 via-brand-500 to-indigo-500 shadow-lg shadow-cyan-500/20 transition-transform duration-300 group-hover:scale-105">
-                <img
-                  src="/logo.svg"
-                  alt="VisualSeek Logo"
-                  className="w-full h-full object-contain bg-slate-950 rounded-[11px] p-0.5"
-                />
-              </div>
-              <div className="absolute -inset-0.5 bg-cyan-400 rounded-xl blur opacity-20 group-hover:opacity-40 transition duration-300 pointer-events-none" />
+              <img
+                src="/logo.svg"
+                alt="VisualSeek Logo"
+                className="w-11 h-11 transition-transform duration-300 group-hover:scale-105 group-hover:-rotate-3"
+              />
+              
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <span className="font-extrabold text-lg tracking-tight bg-gradient-to-r from-white via-slate-100 to-slate-300 bg-clip-text text-transparent">
+                <span className="font-extrabold text-lg tracking-tight leading-snug pb-0.5 bg-gradient-to-r from-fuchsia-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent">
                   VisualSeek
                 </span>
                 <span className="text-[10px] uppercase font-mono px-1.5 py-0.5 rounded bg-brand-500/10 text-brand-400 border border-brand-500/20 font-semibold">
@@ -103,7 +101,7 @@ export default function Navbar({ activeTab, setActiveTab, onOpenUpload, stats })
 
             <button
               onClick={onOpenUpload}
-              className="flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-brand-600 to-brand-500 hover:from-brand-500 hover:to-brand-400 text-white font-medium text-sm transition-all shadow-lg shadow-brand-500/25 active:scale-95"
+              className="flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-fuchsia-500 via-purple-500 to-indigo-500 hover:from-fuchsia-400 hover:to-indigo-400 text-white font-medium text-sm transition-all shadow-lg shadow-brand-500/25 active:scale-95"
             >
               <Upload className="w-4 h-4" />
               <span>Upload Images</span>

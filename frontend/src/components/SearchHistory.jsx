@@ -16,7 +16,7 @@ export default function SearchHistory({
             <History className="w-5 h-5" />
           </div>
           <div>
-            <h3 className="text-base font-semibold text-white">Search History</h3>
+            <h3 className="text-base font-semibold text-slate-100">Search History</h3>
             <p className="text-xs text-slate-400">Past multimodal and natural-language queries</p>
           </div>
         </div>
@@ -75,7 +75,7 @@ export default function SearchHistory({
                       {item.created_at}
                     </span>
                   </div>
-                  <h4 className="text-sm font-semibold text-white mt-1">
+                  <h4 className="text-sm font-semibold text-slate-100 mt-1">
                     {item.query_type === 'text' ? (
                       <span>&ldquo;{item.query_text}&rdquo;</span>
                     ) : (
