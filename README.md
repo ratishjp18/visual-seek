@@ -118,4 +118,4 @@ pnpm install # or npm install
 # Start Vite development server
 pnpm run dev # or npm run dev
 ```
-Frontend UI will be running at `http://localhost:5173`.
+Frontend UI will be running at `http://localhost:5174`.
